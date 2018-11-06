@@ -1,1 +1,2 @@
-Welcome to the hao wiki!
+Welcome to the hao pic hub!
+------------------------
