@@ -21,4 +21,4 @@
 ![mmexport1541156346041.jpg](https://github.com/qyh/hao/raw/master/age_1/month_1/mmexport1541156346041.jpg)
 ![IMG_20181026_074259.jpg](https://github.com/qyh/hao/raw/master/age_1/month_1/IMG_20181026_074259.jpg)
 ![IMG_20181025_225126.jpg](https://github.com/qyh/hao/raw/master/age_1/month_1/IMG_20181025_225126.jpg)
-[pre](https://github.com/qyh/hao/wiki)
+[回到主页](https://github.com/qyh/hao/wiki)
